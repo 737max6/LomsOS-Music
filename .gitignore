@@ -1,0 +1,9 @@
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# app runtime data
+os/users.dat
+home/
+*.log
